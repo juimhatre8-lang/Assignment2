@@ -1,0 +1,6 @@
+n = int(input("Enter a number:"))
+x = float(n)
+print("integer =",n)
+print("type=",type(n))
+print("float =",x)
+print("type=",type(x))
